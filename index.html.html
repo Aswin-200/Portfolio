@@ -1,0 +1,138 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Aswin Suresh Portfolio</title>
+<meta name="claude:search" content="Manga-style online portfolio of Aswin Suresh, a software developer. It shows an introduction, skills, a bird species identification project, internship, training, education, certifications and contact details in black, white and red comic panels.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap">
+<style>
+/* Layout: one column of manga panels; single printed-page look */
+:root{--ink:#111;--paper:#fff;--red:#c4161c;--tone:#d9d9d9;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper) radial-gradient(var(--tone) 1.2px,transparent 1.3px) 0 0/10px 10px;color:var(--ink);font:19px/1.5 'Comic Neue','Comic Sans MS',cursive}
+.wrap{max-width:880px;margin:0 auto;padding-block:20px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:18px}
+h1,h2,h3{font-family:'Bangers',Impact,sans-serif;font-weight:400;letter-spacing:.04em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(52px,13vw,104px)}
+h2{font-size:clamp(32px,7vw,48px);background:var(--ink);color:var(--paper);padding:8px 20px;scroll-margin-top:12px}
+h2.alt{background:var(--red)}
+h3{font-size:28px;color:var(--red)}
+p,ul{margin:0}ul{padding-left:22px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a,button{font:700 17px 'Comic Neue',cursive;background:var(--paper);color:var(--ink);border:3px solid var(--ink);padding:8px 16px;text-decoration:none;cursor:pointer}
+nav a:hover,button:hover{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.panel{background:var(--paper);border:4px solid var(--ink);padding:22px;box-shadow:6px 6px 0 var(--ink);display:flex;flex-direction:column;gap:10px;min-width:0}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;align-items:center}
+.role{align-self:flex-start;background:var(--red);color:var(--paper);font:34px 'Bangers',Impact,sans-serif;letter-spacing:.05em;padding:4px 14px}
+.bubble{align-self:flex-start;border:3px solid var(--ink);border-radius:40px;padding:12px 22px;font-weight:700}
+svg{width:100%;height:auto;max-height:420px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.flow{display:flex;flex-wrap:wrap;gap:8px}
+.flow span{flex:1 1 130px;border:3px solid var(--ink);padding:10px;text-align:center;font-weight:700}
+.end{background:var(--red);color:var(--paper);align-items:center;text-align:center;overflow-wrap:anywhere}
+.end h2{background:none;padding:0}
+.end .sel{font-size:22px;font-weight:700;user-select:all}
+</style>
+<main class="wrap">
+<header class="panel">
+<div class="hero">
+<div style="display:flex;flex-direction:column;gap:14px;min-width:0">
+<p><b>VOLUME 1 · THE DEVELOPER'S JOURNEY</b></p>
+<h1>Aswin Suresh</h1>
+<div class="role">SOFTWARE DEVELOPER</div>
+<p class="bubble">Ready for my first developer role, and open to other fields too!</p>
+<p>MCA graduate · Alappuzha, Kerala</p>
+</div>
+<svg viewBox="160 70 410 430" role="img" aria-label="Manga character of a developer">
+<g stroke="#111" stroke-width="6" stroke-linejoin="round">
+<path d="M190 500Q215 470 300 455L364 495L428 455Q515 470 540 500Z" fill="#222"/>
+<path d="M250 260Q245 430 364 480Q483 430 478 260Q460 170 364 170Q268 170 250 260Z" fill="#fff"/>
+<path d="M230 330L205 230L245 235L225 140L290 170L305 90L360 140L420 80L435 150L510 120L490 200L535 225L495 250L500 330L470 250L430 215L415 265L385 205L340 260L335 210L285 265L275 240Z" fill="#111"/>
+<ellipse cx="312" cy="320" rx="23" ry="30" fill="#111"/><ellipse cx="416" cy="320" rx="23" ry="30" fill="#111"/>
+<path d="M280 278L342 270M386 270L448 278" fill="none"/>
+<path d="M325 405Q364 440 405 402Z" fill="#c4161c"/>
+</g>
+<circle cx="320" cy="308" r="9" fill="#fff"/><circle cx="424" cy="308" r="9" fill="#fff"/>
+</svg>
+</div>
+</header>
+<nav aria-label="Sections"><a href="#story">Story</a><a href="#skills">Skills</a><a href="#missions">Projects</a><a href="#training">Training</a><a href="#contact">Contact</a></nav>
+
+<h2 id="story">Ch. 1: Origin story</h2>
+<section class="panel">
+<p>I'm an MCA graduate with hands-on experience in <b>Java, SQL, backend development and web technologies</b>, and I also work with Python and Django.</p>
+<p>I'm looking for an entry-level Software Developer role and I'm open to working in other fields too. I bring problem-solving, analytical thinking, teamwork and adaptability.</p>
+</section>
+
+<h2 id="skills" class="alt">Ch. 2: Power-ups</h2>
+<div class="grid">
+<div class="panel"><h3>Programming</h3><p>Java, Python, PHP, SQL</p></div>
+<div class="panel"><h3>Java arsenal</h3><p>Core Java, OOP, JDBC, Servlets, Spring (basic)</p></div>
+<div class="panel"><h3>Web</h3><p>HTML5, CSS3, JavaScript</p></div>
+<div class="panel"><h3>Backend</h3><p>Django, Backend Development, Full Stack Development</p></div>
+<div class="panel"><h3>Database</h3><p>MySQL, SQL Queries, Joins, Aggregations</p></div>
+<div class="panel"><h3>Tools</h3><p>Git, GitHub, VS Code</p></div>
+</div>
+
+<h2 id="missions">Ch. 3: Missions</h2>
+<section class="panel">
+<h3>Bird species identification</h3>
+<p>A web application that identifies bird species from uploaded images.</p>
+<div class="flow"><span>1. Upload image</span><span>2. Django app</span><span>3. CNN model</span><span>4. Species result</span></div>
+<ul>
+<li>Implemented a CNN-based deep learning model for image classification</li>
+<li>Built backend and database functionality with Django and MySQL</li>
+<li>Developed web interfaces with HTML, CSS and JavaScript</li>
+<li>Added image upload and model-based prediction</li>
+<li>Combined frontend, backend, database and machine learning into an end-to-end system</li>
+</ul>
+</section>
+
+<section class="panel">
+<h3>Auction</h3>
+<p>An online auction and bidding website built with <b>PHP and MySQL</b>. Sellers upload products for auction, and bidders register and place bids.</p>
+<div class="flow"><span>1. Seller lists product</span><span>2. Bidder registers</span><span>3. Bids are placed</span></div>
+<p>Based on the popular English auction method, it allows multiple bids per user and keeps all records in one database.</p>
+</section>
+
+<h2 id="training" class="alt">Ch. 4: Training arc</h2>
+<section class="panel">
+<h3>Java Intern · Shellsquare Softwares Pvt Ltd</h3>
+<p><b>Thiruvananthapuram · Jul 2026 to Sep 2026</b></p>
+<ul>
+<li>Developed, tested and debugged Java applications under the guidance of senior developers</li>
+<li>Applied OOP concepts and used Java libraries to implement assigned requirements</li>
+<li>Supported database operations and application testing</li>
+<li>Collaborated with the team to understand requirements and complete tasks</li>
+</ul>
+</section>
+<section class="panel">
+<h3>Trainee Intern · QSpiders, Kochi</h3>
+<p><b>Apr 2026 to Jul 2026</b></p>
+<p>Intensive Java Full Stack training: Core Java, JDBC, Servlets, basic Spring, HTML, CSS, JavaScript and SQL. Built mini-projects across frontend, backend and database.</p>
+</section>
+<section class="panel">
+<h3>Education</h3>
+<p><b>Master of Computer Applications (MCA), 2026</b><br>MACFAST, Thiruvalla, Kerala</p>
+<p><b>Bachelor of Computer Applications (BCA), 2021 to 2024</b><br>Mangalam M.C. Varghese College, Ettumanoor, Kottayam, Kerala</p>
+</section>
+<div class="grid">
+<div class="panel"><h3>Badges earned</h3><p>NPTEL Python Programming Certification (2026)</p><p>MERN Stack Certification (2025)</p></div>
+<div class="panel"><h3>Special abilities</h3><p>Quick learner and adaptable, strong analytical thinking, consistent and disciplined, team-oriented</p></div>
+</div>
+
+<section class="panel end" id="contact">
+<h2>To be continued... with your team?</h2>
+<p class="sel" id="email">aswinsuresh0078@gmail.com</p>
+<button type="button" id="copy">Copy email</button>
+<p class="sel">+91-8590961803</p>
+<p>Alappuzha, Kerala, India</p>
+</section>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+var b=this,el=document.getElementById('email');
+function select(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Email selected, copy it'}
+try{navigator.clipboard.writeText(el.textContent).then(function(){b.textContent='Email copied'},select)}catch(e){select()}
+});
+</script>
